@@ -1,6 +1,6 @@
 cask "simplecodexbar" do
-  version "0.3.2"
-  sha256 "b4f8f21ff231605ef52df53e95d83d23934d6c83ba5566dc32f8b4a901d220a3"
+  version "0.3.3"
+  sha256 "5e6c361cb18f94dbc5b9fffc15c472c5e4de139985cbb8543b20638614053f1d"
 
   url "https://github.com/mayflies-app/simple-codex-bar/releases/download/v#{version}/SimpleCodexBar-#{version}-universal.dmg"
   name "SimpleCodexBar"
