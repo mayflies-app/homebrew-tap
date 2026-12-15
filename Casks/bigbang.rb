@@ -1,6 +1,6 @@
 cask "bigbang" do
-  version "0.2.4"
-  sha256 "239139b1ea2ea5ba9e4696d6cc40d14f7fc4ae57070b0b180b5eb2caf1214223"
+  version "0.3.0"
+  sha256 "cc494700491f293fecf4f7383f565c90e92de2ca4b07fe3f5bbd32c0e78e1115"
 
   url "https://github.com/mayflies-app/big-bang/releases/download/v#{version}/BigBang-#{version}-universal.dmg"
   name "BigBang"
